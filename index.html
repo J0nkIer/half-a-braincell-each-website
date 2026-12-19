@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The official website of Half A Braincell Each, a YouTube channel run by three friends. Videos, announcements and fanart.">
+    <title>Half A Braincell Each</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="blob blob-one"></div>
+<div class="blob blob-two"></div>
+<div class="blob blob-three"></div>
+<div class="blob blob-four"></div>
+
+<header class="site-header">
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">
+                <img src="assets/logo.png" alt="Half A Braincell Each logo">
+            </span>
+            <span>Half A Braincell Each</span>
+        </a>
+
+        <button class="menu-button" id="menu-button" aria-label="Open menu" aria-expanded="false" type="button">☰</button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#uploads">Videos</a></li>
+            <li><a href="#announcements">News</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#fanart">Fanart</a></li>
+            <li id="merch-nav-item" class="hidden"><a href="#merch">Merch</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section class="channel-banner">
+        <img src="assets/channel-banner.jpg" alt="Half A Braincell Each channel banner">
+    </section>
+
+    <section class="hero">
+        <div class="hero-shape"></div>
+
+        <div class="hero-inner">
+            <div class="hero-copy">
+                <span class="sticker">OFFICIAL WEBSITE!</span>
+
+                <h1>Half A Braincell Each</h1>
+
+                <p>
+                    Welcome to the official Half A Braincell Each Website!
+                    Videos, announcements, fanart and (hopefully) more!
+                </p>
+
+                <a
+                    class="youtube-button"
+                    href="https://www.youtube.com/channel/UC45YiM8Mh0IgWJgUPh4B9gw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span>▶</span>
+                    Watch on YouTube
+                </a>
+            </div>
+
+            <div class="hero-character">
+                <div class="character-circle">
+                    <img src="assets/images/profile.jpg" alt="Half A Braincell Each profile picture">
+                </div>
+                <div class="character-sparkle">✦</div>
+            </div>
+        </div>
+
+        <div class="wave-bottom"></div>
+    </section>
+
+    <section id="uploads" class="content-section">
+        <div class="section-heading">
+            <div class="section-icon">▶</div>
+            <div>
+                <h2>Latest Uploads</h2>
+                <p>Fresh videos straight from the channel!</p>
+            </div>
+        </div>
+
+        <div class="video-grid" id="video-grid"></div>
+
+        <div class="see-more-container hidden" id="videos-more-container">
+            <button type="button" class="see-more-button" id="videos-more-button" aria-expanded="false" aria-controls="video-grid">
+                <span class="button-text">See More Videos</span>
+                <span class="button-arrow">▼</span>
+            </button>
+        </div>
+    </section>
+
+    <section id="announcements" class="orange-section">
+        <div class="content-section">
+            <div class="section-heading">
+                <div class="section-icon white-icon">!</div>
+                <div>
+                    <h2>Announcements!</h2>
+                    <p>News, updates and announcements!</p>
+                </div>
+            </div>
+
+            <div class="announcement-list" id="announcement-list"></div>
+
+            <div class="see-more-container hidden" id="announcements-more-container">
+                <button type="button" class="see-more-button" id="announcements-more-button" aria-expanded="false" aria-controls="announcement-list">
+                    <span class="button-text">See More Announcements</span>
+                    <span class="button-arrow">▼</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="content-section">
+        <div class="section-heading">
+            <div class="section-icon">★</div>
+            <div>
+                <h2>About the Channel</h2>
+                <p>What's this channel all about?</p>
+            </div>
+        </div>
+
+        <div class="paper-card">
+            <div class="paper-corner">✦</div>
+
+            <div class="about-preview">
+                <p>
+                    Half A Braincell Each is a YouTube channel run by three
+                    friends who have a passion for playing games, creating
+                    art, and telling stories. We all wanna bring you the best
+                    videos we can while still being funny, creative and
+                    enjoyable to watch!
+                </p>
+            </div>
+
+            <div class="about-more">
+                <a href="about.html" class="see-more-button">
+                    <span>See More</span>
+                    <span>→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="fanart" class="orange-section">
+        <div class="content-section">
+            <div class="section-heading">
+                <div class="section-icon white-icon">🎨</div>
+                <div>
+                    <h2>Fanart Corner</h2>
+                    <p>Look what our community made!</p>
+                </div>
+            </div>
+
+            <div class="fanart-card">
+                <div class="fanart-copy">
+                    <div class="art-star">★</div>
+                    <h3>Made some fanart?</h3>
+                    <p>
+                        We'd love to see what you've made! Send your fanart
+                        to the us here. (uh it's all email srry)
+                    </p>
+                    <div class="mini-doodles">✦　♡　✧　★</div>
+                </div>
+
+                <form id="fanart-form">
+                    <label for="fan-name">Name</label>
+                    <input type="text" id="fan-name" name="name" placeholder="Your name" required>
+
+                    <label for="fan-email">Email</label>
+                    <input type="email" id="fan-email" name="email" placeholder="you@example.com" required>
+
+                    <label for="fan-art-url">Artwork link</label>
+                    <input type="url" id="fan-art-url" name="artwork" placeholder="https://..." required>
+
+                    <label for="fan-message">Message</label>
+                    <textarea id="fan-message" name="message" placeholder="Tell us about the art!"></textarea>
+
+                    <button type="submit" class="submit-button">✨ Send Fanart</button>
+
+                    <p id="form-message" class="form-message" role="status">
+                        Your email app should open up, from there just send it to us!
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="merch" class="content-section hidden">
+        <div class="section-heading">
+            <div class="section-icon">🛍</div>
+            <div>
+                <h2>Official Merch</h2>
+                <p>Grab some Half A Braincell Each Goods! (still wip no merch yet lolz)</p>
+            </div>
+        </div>
+
+        <div class="merch-grid" id="merch-grid"></div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-logo">Half A Braincell Each</div>
+        <p>Thank you for being a part of the community! We love y'all!</p>
+        <p>© 2027 · Est. 2027</p>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
