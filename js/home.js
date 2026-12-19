@@ -10,7 +10,7 @@ const videos = [
         title: "WE WENT ON A ROAD TRIP (GONE WRONG?!) | A Long Road",
         date: "Decemeber 17, 2026",
         description: "second time that i've used that (gone wrong) bit",
-        thumbnail: "assets/images/video24.png",
+        thumbnail: "assets/images/video24.jpg",
         url: "https://youtu.be/V9oSGCh_Qh8?si=IhQdTIHYsO8e0HGi"
     },
      {
